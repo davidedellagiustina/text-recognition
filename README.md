@@ -1,4 +1,4 @@
-# Text Recognition in Images
+# Text recognition in images
 
 All the software included in this repository was developed during the 1st edition (2019) of the Computer Science Hackathon organized by the University of Udine.
 
